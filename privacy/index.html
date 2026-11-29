@@ -18,7 +18,7 @@
 <p><strong>앱명 / App:</strong> Unweave<br>
    <strong>패키지 / Package:</strong> com.unweave.game<br>
    <strong>운영자 / Operator:</strong> Unweave Studio<br>
-   <strong>시행일 / Effective Date:</strong> 2026-11-23</p>
+   <strong>시행일 / Effective Date:</strong> 2026-11-29</p>
 
 <hr>
 
@@ -36,7 +36,7 @@
   </ul>
   <p>또 게임을 개선하기 위해 Google Firebase 애널리틱스(Google LLC)를 사용합니다. 이 SDK는 다음 정보를 수집합니다.</p>
   <ul>
-    <li><strong>게임 플레이 기록</strong> — 판을 시작하고 끝낸 기록(판 번호, 모드, 클리어 여부, 걸린 시간, 틀린 횟수, 도달한 판), 튜토리얼 시작·완료.</li>
+    <li><strong>게임 플레이 기록</strong> — 판을 시작하고 끝낸 기록(판 번호, 모드, 클리어 여부, 걸린 시간, 틀린 횟수, 도달한 판. 무한 모드는 점수, 지운 선 수, 광고를 보고 이어서 했는지 포함), 튜토리얼 시작·완료.</li>
     <li><strong>앱 사용 정보</strong> — 첫 실행, 세션, 사용 시간 같은 앱 이용 정보.</li>
     <li><strong>기기 식별자</strong> — 앱 인스턴스 ID와 Android 광고 ID(AAID).</li>
     <li><strong>대략적인 위치</strong> — IP 주소로 추정한 국가·지역 수준의 위치.</li>
@@ -90,6 +90,7 @@
 <div class="lang-block">
   <p>Unweave에는 <strong>광고가 포함되어 있습니다</strong> — 퍼즐 화면 하단에 표시되는 배너 광고와,
      판을 몇 번 깰 때마다 한 번씩 판 사이에 나오는 전면 광고입니다(처음 몇 판에는 나오지 않습니다).
+     무한 모드에서는 판이 끝났을 때 <strong>원하는 경우에만</strong> 광고를 보고 이어서 할 수 있습니다(보상형 광고). 보지 않아도 게임을 계속 이용할 수 있습니다.
      <strong>인앱결제는 없습니다.</strong></p>
 </div>
 
@@ -131,7 +132,7 @@
   </ul>
   <p>To improve the game, we also use Google Firebase Analytics (Google LLC). This SDK collects:</p>
   <ul>
-    <li><strong>Gameplay records</strong> — when you start and finish a level (level number, mode, whether it was cleared, time taken, number of mistakes, highest level reached), and tutorial start/completion.</li>
+    <li><strong>Gameplay records</strong> — when you start and finish a level (level number, mode, whether it was cleared, time taken, number of mistakes, highest level reached; in Endless mode, also the score, the number of lines removed, and whether you continued after watching an ad), and tutorial start/completion.</li>
     <li><strong>App usage</strong> — such as first open, sessions, and engagement time.</li>
     <li><strong>Device identifiers</strong> — app instance ID and Android Advertising ID (AAID).</li>
     <li><strong>Approximate location</strong> — country/region-level location estimated from the IP address.</li>
@@ -177,6 +178,7 @@
 <div class="lang-block">
   <p>Unweave <strong>contains advertisements</strong> — a banner ad displayed at the bottom of the puzzle
      screen, and a full-screen interstitial ad shown between levels once every few cleared levels (not during the first few levels).
+     In Endless mode, when a run ends you can <strong>choose</strong> to watch an ad to continue (rewarded ad). Watching is optional.
      <strong>There are no in-app purchases.</strong></p>
 </div>
 
@@ -202,7 +204,7 @@
 
 <footer>
   <p>© 2026 Unweave Studio. All rights reserved.</p>
-  <p>Last updated: 2026-11-23 (Firebase Crashlytics 반영 · 인앱결제 없음)</p>
+  <p>Last updated: 2026-11-29 (무한 모드 · 보상형 광고 반영)</p>
 </footer>
 
 </body>
