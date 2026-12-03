@@ -18,7 +18,7 @@
 <p><strong>앱명 / App:</strong> Unweave<br>
    <strong>패키지 / Package:</strong> com.unweave.game<br>
    <strong>운영자 / Operator:</strong> Unweave Studio<br>
-   <strong>시행일 / Effective Date:</strong> 2026-11-29</p>
+   <strong>시행일 / Effective Date:</strong> 2026-12-04</p>
 
 <hr>
 
@@ -39,6 +39,7 @@
     <li><strong>게임 플레이 기록</strong> — 판을 시작하고 끝낸 기록(판 번호, 모드, 클리어 여부, 걸린 시간, 틀린 횟수, 도달한 판. 무한 모드는 점수, 지운 선 수, 광고를 보고 이어서 했는지 포함), 튜토리얼 시작·완료.</li>
     <li><strong>앱 사용 정보</strong> — 첫 실행, 세션, 사용 시간 같은 앱 이용 정보.</li>
     <li><strong>기기 식별자</strong> — 앱 인스턴스 ID와 Android 광고 ID(AAID).</li>
+    <li><strong>기기 정보</strong> — 기기 모델, 운영체제 버전.</li>
     <li><strong>대략적인 위치</strong> — IP 주소로 추정한 국가·지역 수준의 위치.</li>
   </ul>
   <p>또 앱 오류를 고치기 위해 Google Firebase Crashlytics(Google LLC)를 사용합니다. 앱이 비정상 종료되거나 오류가 날 때 다음 정보를 수집합니다.</p>
@@ -67,7 +68,7 @@
 <div class="lang-block">
   <p>수집된 어떠한 정보도 제3자에게 판매하지 않습니다.<br>
   단, 광고 게재를 위해 Google AdMob SDK가 위 1항의 정보(기기 식별자, IP 주소, 앱 사용 정보, 진단 정보)를,
-  게임 개선을 위해 Google Firebase 애널리틱스 SDK가 위 1항의 정보(게임 플레이 기록, 앱 사용 정보, 기기 식별자, 대략적인 위치)를,
+  게임 개선을 위해 Google Firebase 애널리틱스 SDK가 위 1항의 정보(게임 플레이 기록, 앱 사용 정보, 기기 식별자, 기기 정보, 대략적인 위치)를,
   오류 수정을 위해 Google Firebase Crashlytics SDK가 위 1항의 정보(오류 기록, 기기 정보, 설치 식별자)를
   암호화된 연결(TLS)로 Google LLC의 서버로 전송합니다. Google이 해당 데이터를 처리하는 방식은 아래 정책을 따릅니다.</p>
   <p><strong>개인정보의 국외 이전</strong></p>
@@ -105,7 +106,7 @@
 
 <h2>6. 아동 개인정보</h2>
 <div class="lang-block">
-  <p>본 앱은 만 13세 미만 아동을 주 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+  <p>본 앱은 만 14세 미만 아동을 주 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
 </div>
 
 <h2>7. 문의</h2>
@@ -135,6 +136,7 @@
     <li><strong>Gameplay records</strong> — when you start and finish a level (level number, mode, whether it was cleared, time taken, number of mistakes, highest level reached; in Endless mode, also the score, the number of lines removed, and whether you continued after watching an ad), and tutorial start/completion.</li>
     <li><strong>App usage</strong> — such as first open, sessions, and engagement time.</li>
     <li><strong>Device identifiers</strong> — app instance ID and Android Advertising ID (AAID).</li>
+    <li><strong>Device information</strong> — device model and OS version.</li>
     <li><strong>Approximate location</strong> — country/region-level location estimated from the IP address.</li>
   </ul>
   <p>To fix app errors, we also use Google Firebase Crashlytics (Google LLC). When the app crashes or hits an error, it collects:</p>
@@ -164,7 +166,7 @@
   <p>We do not sell any collected data to third parties.<br>
   However, to serve ads, the Google AdMob SDK transmits the information in section 1 (device identifiers,
   IP address, app interactions, diagnostics), to improve the game, the Google Firebase Analytics SDK transmits the information in section 1
-  (gameplay records, app usage, device identifiers, approximate location), and to fix errors, the Google Firebase Crashlytics SDK
+  (gameplay records, app usage, device identifiers, device information, approximate location), and to fix errors, the Google Firebase Crashlytics SDK
   transmits the information in section 1 (error reports, device information, installation identifiers), to Google LLC's servers over an encrypted (TLS) connection.
   This data may be processed in the United States and other countries where Google operates servers.
   Firebase Analytics event records are deleted 14 months after collection, and Crashlytics error reports after 90 days. Google's handling of that data is governed by the policies below.</p>
@@ -193,7 +195,7 @@
 
 <h3>6. Children's Privacy</h3>
 <div class="lang-block">
-  <p>This app is not primarily directed at children under 13 and does not knowingly collect personal
+  <p>This app is not primarily directed at children under 14 (or the minimum age required in your country) and does not knowingly collect personal
      information from them.</p>
 </div>
 
@@ -204,7 +206,7 @@
 
 <footer>
   <p>© 2026 Unweave Studio. All rights reserved.</p>
-  <p>Last updated: 2026-11-29 (무한 모드 · 보상형 광고 반영)</p>
+  <p>Last updated: 2026-12-04 (아동 나이 만 14세 · 애널리틱스 기기 정보 반영)</p>
 </footer>
 
 </body>
